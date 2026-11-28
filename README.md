@@ -1,12 +1,12 @@
 # Vedal AI · Twin Shift
 
-**在日常 Codex 窗口里看 neuro 的复古电台和 Evil 的地下室，离线听八段直播原声。** [公开版本和 SHA-256 清单](https://github.com/DZHI0019/vedal-ai-twin-shift/releases)
+**在日常 Codex 窗口里看 neuro 的复古电台和 Evil 的地下室，离线听八段直播原声。** [下载 Windows Alpha 1](https://github.com/DZHI0019/vedal-ai-twin-shift/releases/tag/v1.2.0-alpha.1)
 
 给 Windows 版 Codex 的 neuro、Evil 和 Vedal 同人主题。neuro 的「月之亮面」使用暖纸色和 IBM 5100 电台，Evil 的「月之暗面」使用近黑灰阶和地下室场景。代码仍有清晰的增删标记。Vedal AI 是主题署名，模型名称和权限审批由 Codex 显示。
 
 ## 使用
 
-1. 运行所选版本的 `TwinShift-<版本>-Setup.exe`。安装面向当前 Windows 用户，需要 .NET Framework 4.8。打开开始菜单中的 **Twin Shift**。
+1. 运行 `TwinShift-1.2.0-alpha.1-Setup.exe`。安装面向当前 Windows 用户，需要 .NET Framework 4.8。打开开始菜单中的 **Twin Shift**。
 2. 在控制台「外观」备份 Codex 原有的两槽主题，分别将「月之亮面」和「月之暗面」导入 Codex「设置 → 外观」中的浅色和深色槽。选择系统模式后，窗口配色会随系统外观切换。在控制台「外观」打开「显示角色背景」，可分别开关 Vedal 小龟。
 3. 继续从原来的 Codex 图标进入。打开右侧图片或文件预览时，插画和小龟自动收起，关闭面板后恢复。角色场景随窗口移动、缩放，切到其他应用时收起。「跟随系统」以 Codex 窗口的明暗选择图片。
 4. 打开「语音」，点台词旁的 **播放**。可以离线听到 neuro、Evil 和 Vedal 的直播原声。通过 **⋯ → 使用本地 WAV…** 可替换任意一句，选择 **恢复内置语音** 可撤销。
@@ -22,11 +22,11 @@
 
 语音从本地读取。角色背景和自动语音默认关闭。启用背景时，普通安装会在当前 Windows 用户登录后启动托盘伴侣。关闭该开关会移除登录启动项。主题程序没有后台更新服务或遥测。安装本身不会启用插件、应用配色或重启 Codex。恢复、片源和手动卸载步骤见[使用手册](docs/使用手册.html)。
 
-### Beta 兼容情况
+### 已知限制
 
-在 Windows Codex 26.1120.6357.0 上，beta.2 可通过「接入 → 适配新版标题栏」为 Dream Skin 1.5.21 启用菜单与标题栏着色。从 beta.1 升级时请重新导入安装包里的两份壁纸 ZIP，再从 Saved Themes 选择。「还原宿主标题栏」可恢复上游原文件。neuro 和 Evil 的独立测试首页均通过宿主的必需部件检查，输入框完整可见。
-
-小龟可绑定一个专用 Codex 实例。真实审批、代码 diff、任务完成和窗边小龟的同屏验收仍在进行。公开 beta.1 使用未签名安装程序。候选版的签名构建与验签方法见维护手册。
+- 窗口场景已在 Windows Codex 26.1120.6357.0 上验收。可选的标题栏适配适用于 Dream Skin 1.5.21。
+- 八段直播原声可在控制台离线点播。日常 Codex 聊天中由测试通过或失败自动触发语音的链路仍待实机验收。
+- Alpha 1 的 Windows 安装包未签名。发行页附安装包和源码包的 SHA-256 清单。
 
 ## 构建
 
@@ -36,7 +36,7 @@
 ./tools/build.ps1
 ./tools/test.ps1
 ./tools/build.ps1 -MakeNSIS 'C:\Program Files (x86)\NSIS\makensis.exe'
-./tests/installer.ps1 -Installer './out/TwinShift-1.1.0-beta.9-Setup.exe'
+./tests/installer.ps1 -Installer './out/TwinShift-1.2.0-alpha.1-Setup.exe'
 ```
 
 编译产物在 `out/`。主题源、素材署名、版本兼容和复验步骤见[维护手册](docs/MAINTAINING.md)。欢迎提交可复现的问题，附 Codex、Windows、主题版本和操作步骤即可。发截图前请遮盖项目名、聊天内容和个人路径。

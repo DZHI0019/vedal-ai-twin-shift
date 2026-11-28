@@ -42,7 +42,7 @@ Codex 插件仅声明五类异步命令钩子。Windows 默认命令解释器展
 node ./tests/host-hooks.mjs ./out/app
 ./tools/build.ps1 -DreamValidator ../Codex-Dream-Skin/runtime/theme-package-validator.mjs -MakeNSIS 'C:\Program Files (x86)\NSIS\makensis.exe'
 ./tests/dream-skin.ps1 -UpstreamRoot ../Codex-Dream-Skin
-./tests/installer.ps1 -Installer ./out/TwinShift-1.1.0-beta.9-Setup.exe
+./tests/installer.ps1 -Installer ./out/TwinShift-1.2.0-alpha.1-Setup.exe
 ```
 
 在已登录 Windows 桌面上运行 `-CheckWindowScene`，需有开启硬件加速的 Chrome 或 Edge。测试在独立配置中打开本地纯色页，检查两种场景实际改变像素，并验证鼠标命中原窗口。

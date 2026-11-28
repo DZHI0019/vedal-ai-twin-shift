@@ -14,7 +14,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 SCENES = ROOT / "scenes"
 CLIENT_VERSION = "1.5.21"
-RELEASE_DATE = (2026, 11, 27, 0, 0, 0)
+RELEASE_DATE = (2026, 11, 29, 0, 0, 0)
 MEDIA = {
     "theme.json": "application/json",
     "theme.css": "text/css",
@@ -54,7 +54,7 @@ def package_files(slot):
     manifest = {
         "packageVersion": 1,
         "themeId": theme["id"],
-        "version": "1.1.3",
+        "version": "1.2.0",
         "skinApiVersion": 1,
         "minClientVersion": CLIENT_VERSION,
         "platforms": ["macos", "windows"],
